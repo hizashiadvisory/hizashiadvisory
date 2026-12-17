@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hizashi Advisory
 
-<!--
-**hizashiadvisory/hizashiadvisory** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Where Science Meets Strategy**
 
-Here are some ideas to get you started:
+IP • Regulatory strategy • Health policy • Biomedical engineering • Business consulting • Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Helping innovators bring ideas to market.
+
+We work with medical innovators bringing ideas to market. You shouldn't have to thread together the science of biomedical engineering with policy, IP, regulatory, and business on your own. We can weave those pieces for you.
+
+Hizashi Advisory is based remotely, serving clients worldwide. The best way to reach us is by booking here: [Book a session](https://tidycal.com/hizashiadvisory)
+
+Practical guides that weave biomedical engineering with business, IP, regulatory, and health policy strategy are available here: [Purchase a guide](https://tidycal.com/hizashiadvisory/store)
+
+We're not able to give legal or medical advice. Please check with a qualified professional for legal or medical matters.
