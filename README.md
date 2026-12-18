@@ -2,7 +2,7 @@
 
 **Where Science Meets Strategy**
 
-Biomedical engineering • Health policy • Regulatory strategy • Intellectual property • Analytics
+Biomedical engineering • Health policy • Regulatory strategy • Intellectual property research • Analytics
 
 We help medical innovators bring ideas to market.
 
