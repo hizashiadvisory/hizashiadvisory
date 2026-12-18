@@ -4,9 +4,9 @@
 
 IP • Regulatory strategy • Health policy • Biomedical engineering • Business consulting • Analytics
 
-Helping innovators bring ideas to market.
+We help medical innovators bring ideas to market.
 
-We work with medical innovators bringing ideas to market. You shouldn't have to thread together the science of biomedical engineering with policy, IP, regulatory, and business on your own. We can weave those pieces for you.
+We help medical innovators bring ideas to market. You shouldn't have to thread together the science of biomedical engineering with policy, IP, regulatory, and business on your own. We can weave those pieces for you.
 
 Hizashi Advisory is based remotely, serving clients worldwide. The best way to reach us is by booking here: [Book a session](https://tidycal.com/hizashiadvisory)
 
