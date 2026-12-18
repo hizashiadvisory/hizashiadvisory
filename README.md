@@ -8,4 +8,6 @@ We help medical innovators bring ideas to market.
 
 Hizashi Advisory is based remotely, serving clients worldwide.
 
-We're not able to give legal advice. Please check with a qualified professional for legal matters.
+Hizashi Advisory LLC does not provide legal or medical advice.
+
+We provide scientific, technical, intellectual property research, and regulatory strategy support. Patent services requiring professional registration are outside our independent scope. Regulatory documentation and submission support may be undertaken through separately scoped engagements.
