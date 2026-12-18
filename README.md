@@ -2,8 +2,6 @@
 
 **Where Science Meets Strategy**
 
-Biomedical Engineering • Health Policy • Regulatory Strategy • Intellectual Property Research • Analytics
-
 We help medical innovators bring ideas to market.
 
 Hizashi Advisory is based remotely, serving clients worldwide.
