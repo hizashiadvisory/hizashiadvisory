@@ -2,7 +2,7 @@
 
 **Where Science Meets Strategy**
 
-Biomedical engineering • Health policy • Regulatory strategy • IP • Business consulting • Analytics
+Biomedical engineering • Health policy • Regulatory strategy • IP • Analytics
 
 We help medical innovators bring ideas to market.
 
